@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revisão - Publicar Aplicações Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Revisão - Publicar Aplicações Web</h1>
+    <p>Um resumo completo sobre Git, Linux, publicação e conceitos da web moderna</p>
+  </header>
+
+  <main>
+    <section class="card" id="git">
+      <h2>Git</h2>
+      <p>O <strong>Git</strong> é um sistema de controle de versão que registra o histórico de alterações no código. Ele é essencial para o trabalho colaborativo em desenvolvimento de software.</p>
+      <h3>Comandos mais usados</h3>
+      <ul>
+        <li><code>git init</code> → inicia um novo repositório</li>
+        <li><code>git status</code> → mostra o estado dos arquivos</li>
+        <li><code>git add .</code> → adiciona alterações</li>
+        <li><code>git commit -m "mensagem"</code> → registra alterações</li>
+        <li><code>git push</code> → envia para o repositório remoto</li>
+        <li><code>git pull</code> → atualiza o repositório local</li>
+      </ul>
+    </section>
+
+    <section class="card" id="linux">
+      <h2>Comandos Linux</h2>
+      <p>O <strong>Linux</strong> é amplamente usado em servidores web. Conhecer seus comandos é essencial para gerenciar hospedagens e deploys.</p>
+      <ul>
+        <li><code>ls</code> → lista arquivos</li>
+        <li><code>cd</code> → muda de diretório</li>
+        <li><code>mkdir</code> → cria pastas</li>
+        <li><code>rm</code> → remove arquivos</li>
+        <li><code>cp</code> → copia arquivos</li>
+        <li><code>mv</code> → move ou renomeia</li>
+        <li><code>cat</code> → exibe conteúdo de arquivos</li>
+      </ul>
+    </section>
+
+    <section class="card" id="publicacao">
+      <h2>Publicação de Páginas Estáticas</h2>
+      <p>Há várias formas de publicar um site estático gratuitamente. As principais plataformas são:</p>
+
+      <div class="subcard">
+        <h3>GitHub Pages</h3>
+        <ol>
+          <li>Crie um repositório no GitHub e envie seus arquivos.</li>
+          <li>Acesse <strong>Settings → Pages</strong>.</li>
+          <li>Selecione a branch <code>main</code> e salve.</li>
+          <li>O site ficará acessível em <code>https://usuario.github.io/repositorio</code>.</li>
+        </ol>
+      </div>
+
+      <div class="subcard">
+        <h3>Vercel</h3>
+        <ol>
+          <li>Acesse <a href="https://vercel.com" target="_blank">vercel.com</a> e conecte seu GitHub.</li>
+          <li>Importe o projeto e clique em <strong>Deploy</strong>.</li>
+          <li>O site será publicado em <code>https://nomedoprojeto.vercel.app</code>.</li>
+        </ol>
+      </div>
+
+      <div class="subcard">
+        <h3>Netlify</h3>
+        <ol>
+          <li>Acesse <a href="https://www.netlify.com" target="_blank">netlify.com</a> e conecte seu repositório.</li>
+          <li>Clique em <strong>Deploy</strong>.</li>
+          <li>O site será acessível por um link do tipo <code>https://nomesite.netlify.app</code>.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="card" id="https">
+      <h2>HTTPS</h2>
+      <p><strong>HTTPS</strong> (Hypertext Transfer Protocol Secure) é a versão segura do HTTP, que usa criptografia SSL/TLS para proteger os dados trocados entre o navegador e o servidor.</p>
+      <ul>
+        <li>Protege informações sensíveis como senhas e dados pessoais.</li>
+        <li>Melhora a reputação e o SEO do site.</li>
+        <li>É padrão em plataformas como Vercel e Netlify.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="dns">
+      <h2>DNS</h2>
+      <p>O <strong>DNS</strong> (Domain Name System) converte nomes de domínio em endereços IP, permitindo que os usuários acessem sites com nomes fáceis de lembrar.</p>
+      <ul>
+        <li>Um DNS funciona como uma “agenda telefônica” da internet.</li>
+        <li>Exemplo: <code>google.com → 142.250.190.14</code></li>
+        <li>Tipos comuns de registros: A, CNAME, MX, TXT.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 - Revisão desenvolvida para a UC Publicar Aplicações Web</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
